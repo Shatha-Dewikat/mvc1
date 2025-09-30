@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Home\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\Home\\Home\\Migrations\\20250930162317_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Home\\Migrations\\20250930162317_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\home.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\home.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|c:\\users\\user\\source\\repos\\home\\home\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EFA36446-207A-409D-B4F3-7D70E02FB08E}|Home\\Home.csproj|solutionrelative:home\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Home\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Home\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:25:10.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250930162317_initial.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Migrations\\20250930162317_initial.cs",
+              "RelativeDocumentMoniker": "Home\\Migrations\\20250930162317_initial.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Migrations\\20250930162317_initial.cs",
+              "RelativeToolTip": "Home\\Migrations\\20250930162317_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:23:17.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Home\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Models\\Category.cs",
+              "RelativeToolTip": "Home\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:13:42.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Home\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Home\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:09:59.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Home",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Home.csproj",
+              "RelativeDocumentMoniker": "Home\\Home.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Home.csproj",
+              "RelativeToolTip": "Home\\Home.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T16:04:41.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "Home\\Views\\Users\\Details.cshtml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "Home\\Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T15:40:45.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "Home\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "Home\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T15:38:15.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Home\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Home\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T15:33:05.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Home\\Home\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Home\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Home\\Home\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Home\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:26:17.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

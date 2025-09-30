@@ -1,0 +1,46 @@
+﻿<!Doctype html>
+<html>
+<head>
+</head>
+<body>
+    <h1>All Users</h1>
+
+    @foreach (var user in Model)
+    {
+        <h2>@user</h2>
+    }
+
+    <ul>
+        @foreach (var item in Model)
+        {
+            <li>@item</li>
+        }
+    </ul>
+
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>#</th>
+            <th>User</th>
+        </tr>
+        @{
+            var index = 1;
+        }
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@index</td>
+                <td>@user</td>
+            </tr>
+            index++;
+        }
+    </table>
+
+    <select id="users" name="users">
+        @foreach (var user in Model)
+        {
+            <option value="@user">@user</option>
+        }
+    </select>
+
+</body>
+</html>
